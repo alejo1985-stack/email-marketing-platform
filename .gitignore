@@ -1,0 +1,4 @@
+node_modules/
+.env
+dist/
+.docker_postgres_data/
